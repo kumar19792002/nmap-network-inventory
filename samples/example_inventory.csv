@@ -1,0 +1,16 @@
+ip,hostname,mac,vendor,os,port,service,product,version
+192.168.56.1,macmini-host,0A:00:27:00:00:01,,macOS 14 (96%),22/tcp,ssh,OpenSSH,9.0
+192.168.56.10,splunk01,08:00:27:AA:00:10,Oracle VirtualBox virtual NIC,Linux 5.X (96%),21/tcp,ftp,vsftpd,3.0.5
+192.168.56.10,splunk01,08:00:27:AA:00:10,Oracle VirtualBox virtual NIC,Linux 5.X (96%),22/tcp,ssh,OpenSSH,9.6p1 Ubuntu
+192.168.56.10,splunk01,08:00:27:AA:00:10,Oracle VirtualBox virtual NIC,Linux 5.X (96%),23/tcp,telnet,Linux telnetd,
+192.168.56.10,splunk01,08:00:27:AA:00:10,Oracle VirtualBox virtual NIC,Linux 5.X (96%),8000/tcp,http,Splunkd httpd,
+192.168.56.10,splunk01,08:00:27:AA:00:10,Oracle VirtualBox virtual NIC,Linux 5.X (96%),8089/tcp,ssl/http,Splunkd httpd,
+192.168.56.10,splunk01,08:00:27:AA:00:10,Oracle VirtualBox virtual NIC,Linux 5.X (96%),9997/tcp,palace-6,,
+192.168.56.30,win11-01,08:00:27:AA:00:30,Oracle VirtualBox virtual NIC,Microsoft Windows 11 (96%),135/tcp,msrpc,Microsoft Windows RPC,
+192.168.56.30,win11-01,08:00:27:AA:00:30,Oracle VirtualBox virtual NIC,Microsoft Windows 11 (96%),445/tcp,microsoft-ds,,
+192.168.56.101,kali,08:00:27:BB:01:01,Oracle VirtualBox virtual NIC,Linux 6.X (96%),,,,
+192.168.56.102,winsrv2025,08:00:27:AA:01:02,Oracle VirtualBox virtual NIC,Microsoft Windows Server 2025 (96%),135/tcp,msrpc,Microsoft Windows RPC,
+192.168.56.102,winsrv2025,08:00:27:AA:01:02,Oracle VirtualBox virtual NIC,Microsoft Windows Server 2025 (96%),139/tcp,netbios-ssn,,
+192.168.56.102,winsrv2025,08:00:27:AA:01:02,Oracle VirtualBox virtual NIC,Microsoft Windows Server 2025 (96%),445/tcp,microsoft-ds,,
+192.168.56.102,winsrv2025,08:00:27:AA:01:02,Oracle VirtualBox virtual NIC,Microsoft Windows Server 2025 (96%),3389/tcp,ms-wbt-server,Microsoft Terminal Services,
+192.168.56.102,winsrv2025,08:00:27:AA:01:02,Oracle VirtualBox virtual NIC,Microsoft Windows Server 2025 (96%),5985/tcp,http,Microsoft HTTPAPI httpd,2.0

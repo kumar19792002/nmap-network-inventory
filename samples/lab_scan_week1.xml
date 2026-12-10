@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nmaprun scanner="nmap" args="nmap -sS -sV -O -oX scan.xml 192.168.56.0/24" start="1796137200" version="7.95">
+<host><status state="up" reason="arp-response"/>
+<address addr="192.168.56.1" addrtype="ipv4"/>
+<address addr="0A:00:27:00:00:01" addrtype="mac" vendor=""/>
+<hostnames><hostname name="macmini-host" type="PTR"/></hostnames><ports>
+<port protocol="tcp" portid="22"><state state="open" reason="syn-ack"/><service name="ssh" product="OpenSSH" version="9.0" method="probed"/></port>
+</ports><os><osmatch name="macOS 14" accuracy="96"/></os></host>
+<host><status state="up" reason="arp-response"/>
+<address addr="192.168.56.10" addrtype="ipv4"/>
+<address addr="08:00:27:AA:00:10" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames><hostname name="splunk01" type="PTR"/></hostnames><ports>
+<port protocol="tcp" portid="22"><state state="open" reason="syn-ack"/><service name="ssh" product="OpenSSH" version="9.6p1 Ubuntu" method="probed"/></port>
+<port protocol="tcp" portid="8000"><state state="open" reason="syn-ack"/><service name="http" product="Splunkd httpd" version="" method="probed"/></port>
+<port protocol="tcp" portid="8089"><state state="open" reason="syn-ack"/><service name="ssl/http" product="Splunkd httpd" version="" method="probed"/></port>
+<port protocol="tcp" portid="9997"><state state="open" reason="syn-ack"/><service name="palace-6" product="" version="" method="probed"/></port>
+</ports><os><osmatch name="Linux 5.X" accuracy="96"/></os></host>
+<host><status state="up" reason="arp-response"/>
+<address addr="192.168.56.101" addrtype="ipv4"/>
+<address addr="08:00:27:BB:01:01" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames><hostname name="kali" type="PTR"/></hostnames><ports>
+</ports><os><osmatch name="Linux 6.X" accuracy="96"/></os></host>
+<host><status state="up" reason="arp-response"/>
+<address addr="192.168.56.102" addrtype="ipv4"/>
+<address addr="08:00:27:AA:01:02" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames><hostname name="winsrv2025" type="PTR"/></hostnames><ports>
+<port protocol="tcp" portid="135"><state state="open" reason="syn-ack"/><service name="msrpc" product="Microsoft Windows RPC" version="" method="probed"/></port>
+<port protocol="tcp" portid="139"><state state="open" reason="syn-ack"/><service name="netbios-ssn" product="" version="" method="probed"/></port>
+<port protocol="tcp" portid="445"><state state="open" reason="syn-ack"/><service name="microsoft-ds" product="" version="" method="probed"/></port>
+<port protocol="tcp" portid="3389"><state state="open" reason="syn-ack"/><service name="ms-wbt-server" product="Microsoft Terminal Services" version="" method="probed"/></port>
+<port protocol="tcp" portid="5985"><state state="open" reason="syn-ack"/><service name="http" product="Microsoft HTTPAPI httpd" version="2.0" method="probed"/></port>
+</ports><os><osmatch name="Microsoft Windows Server 2025" accuracy="96"/></os></host>
+</nmaprun>
